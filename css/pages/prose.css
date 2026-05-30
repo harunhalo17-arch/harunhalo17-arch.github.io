@@ -1,0 +1,58 @@
+/* =========================================================
+   Real -- Prose Pages (Terms, Privacy, Cookies)
+   ========================================================= */
+
+.prose-page {
+  padding: clamp(120px, 14vw, 180px) 0 clamp(80px, 10vw, 120px);
+}
+.prose-page .container { max-width: 760px; }
+.prose-eyebrow {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--fg-50);
+  margin-bottom: 16px;
+  display: block;
+}
+.prose-page h1 {
+  font-size: clamp(40px, 5.5vw, 64px);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  margin: 0 0 16px;
+}
+.prose-page .lede {
+  margin-bottom: clamp(40px, 5vw, 60px);
+}
+.prose-body {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--fg-70);
+}
+.prose-body h2 {
+  font-size: clamp(22px, 2.4vw, 30px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--fg);
+  margin: clamp(40px, 5vw, 56px) 0 16px;
+  line-height: 1.2;
+}
+.prose-body h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--fg);
+  margin: 28px 0 10px;
+}
+.prose-body p { margin: 0 0 14px; }
+.prose-body a { color: var(--fg); text-decoration: underline; text-decoration-color: var(--fg-30); text-underline-offset: 3px; }
+.prose-body a:hover { text-decoration-color: var(--fg); }
+.prose-body ul, .prose-body ol { margin: 0 0 16px; padding-left: 22px; }
+.prose-body li { margin: 0 0 6px; }
+.prose-body strong { color: var(--fg); font-weight: 600; }
+.prose-body code { background: rgba(255,255,255,0.06); padding: 1px 6px; border-radius: 4px; font-family: var(--mono); font-size: 0.9em; }
+.prose-meta {
+  font-size: 13px;
+  color: var(--fg-30);
+  margin-top: clamp(48px, 6vw, 72px);
+  padding-top: var(--s4);
+  border-top: 1px solid var(--border);
+}

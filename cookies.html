@@ -1,0 +1,305 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from projectreal.net/cookies by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 30 May 2026 20:30:31 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#000000" />
+<title>Cookie Policy — Real</title>
+<meta name="description" content="How Real uses cookies." />
+<link rel="canonical" href="cookies.html" />
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png" />
+  <link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png" />
+  <link rel="shortcut icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<link rel="stylesheet" href="css/system.css" />
+  <script src="js/status-banner.js" defer></script>
+</head>
+<body>
+<div class="scroll-progress"></div>
+
+<nav class="nav" role="navigation" aria-label="Main">
+  <div class="nav-inner">
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-logo"><img src="assets/real-icon.png" alt="Real" /></a></li>
+      <li><a href="index.html#models">Tour</a></li>
+      <li><a href="index.html#features">Why Real</a></li>
+      <li><a href="index.html#themes">Themes</a></li>
+      <li><a href="license.html">License</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="https://discord.gg/projectreal" target="_blank" rel="noopener">Discord</a></li>
+    </ul>
+    <div class="nav-cta">
+      <div id="nav-auth-out">
+        <a href="login5aa0.html?next=/dashboard" class="btn btn-ghost btn-sm">Sign in</a>
+        <a href="register.html" class="btn btn-primary btn-sm">Get started</a>
+      </div>
+      <div id="nav-auth-in">
+        <div class="nav-avatar" id="nav-avatar"></div>
+        <span id="nav-username"></span>
+        <a href="dashboard.html" class="btn btn-ghost btn-sm">Dashboard</a>
+        <button id="nav-signout" class="btn btn-ghost btn-sm">Sign out</button>
+      </div>
+    </div>
+    <button class="nav-mobile-btn" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<nav class="nav-drawer" aria-label="Mobile">
+  <a href="index.html">Home</a><a href="index.html#models">Tour</a><a href="index.html#features">Why Real</a><a href="index.html#themes">Themes</a>
+  <a href="license.html">License</a><a href="about.html">About</a>
+  <a href="https://discord.gg/projectreal" target="_blank" rel="noopener">Discord</a>
+  <a id="drawer-signin" href="login5aa0.html?next=/dashboard">Sign in</a>
+  <a id="drawer-register" href="register.html">Create account</a>
+  <a id="drawer-dashboard" href="dashboard.html" style="display:none;">Dashboard</a>
+  <button id="drawer-signout" style="display:none;">Sign out</button>
+</nav>
+
+<header class="prose-page" style="padding-bottom: 0;">
+  <div class="container">
+    <p class="prose-eyebrow" data-reveal>Legal</p>
+    <h1 data-reveal>Cookie Policy.</h1>
+    <p class="lede" data-reveal style="color: var(--fg-70);">What sits in your browser. What it does. How to turn it off.</p>
+  </div>
+</header>
+
+<section style="padding: clamp(40px, 5vw, 64px) 0 clamp(80px, 10vw, 120px);">
+  <div class="container container-prose">
+    <div class="prose-body" data-reveal>
+
+      <p>This Cookie Policy explains which cookies <strong>Project Real</strong> uses on <strong>projectreal.net</strong> and <strong>api.projectreal.net</strong>. It is part of our <a href="privacy.html">Privacy Policy</a>.</p>
+
+      <h2>1. Summary</h2>
+      <p>We currently use essential cookies for login, CSRF protection, cookie preferences, and Cloudflare security. We do not use analytics, advertising, or marketing cookies on projectreal.net as of May 2026.</p>
+
+      <div class="legal-box">
+        <p><strong>Legal basis:</strong> Where GDPR-style laws apply, cookies and related personal-data processing listed below are used for performance of a contract (account login, license redemption, account management) and for legitimate interests in IT security, fraud prevention, CSRF protection, and abuse prevention. Non-essential cookies would require consent before use in regions where that is required.</p>
+      </div>
+
+      <h2>2. Cookies set by Project Real</h2>
+
+      <div class="cookie-policy-table-wrap">
+        <table class="cookie-policy-table">
+          <colgroup>
+            <col style="width:14%">
+            <col style="width:14%">
+            <col style="width:36%">
+            <col style="width:14%">
+            <col style="width:14%">
+            <col style="width:8%">
+          </colgroup>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Domain</th>
+              <th>Purpose</th>
+              <th>Duration</th>
+              <th>Attributes</th>
+              <th>Type</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>account_session</code></td>
+              <td><code>projectreal.net</code></td>
+              <td>Keeps you signed in and lets the API verify authenticated account requests.</td>
+              <td>24 hours standard; 30 days if "Remember me" or Discord sign-in is used</td>
+              <td>
+                <span class="cookie-attr-badge badge-ho">HttpOnly</span>
+                <span class="cookie-attr-badge badge-sec">Secure</span>
+                <span class="cookie-attr-badge badge-lax">SameSite=Lax</span>
+              </td>
+              <td>Essential</td>
+            </tr>
+            <tr>
+              <td><code>account_csrf</code></td>
+              <td><code>projectreal.net</code></td>
+              <td>Protects account actions against CSRF. Because it uses <code>Domain=projectreal.net</code>, browser DevTools may show it under both the main site and API subdomain; this is one domain-scoped cookie.</td>
+              <td>Matches the <code>account_session</code> duration</td>
+              <td>
+                <span class="cookie-attr-badge badge-js">JS-readable</span>
+                <span class="cookie-attr-badge badge-sec">Secure</span>
+                <span class="cookie-attr-badge badge-lax">SameSite=Lax</span>
+              </td>
+              <td>Essential</td>
+            </tr>
+            <tr>
+              <td><code>real_cookie_consent</code></td>
+              <td><code>projectreal.net</code></td>
+              <td>Stores your cookie preference so the banner does not appear on every visit.</td>
+              <td>1 year</td>
+              <td>
+                <span class="cookie-attr-badge badge-js">JS-readable</span>
+                <span class="cookie-attr-badge badge-sec">Secure</span>
+                <span class="cookie-attr-badge badge-lax">SameSite=Lax</span>
+              </td>
+              <td>Essential</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>3. Third-party cookies</h2>
+
+      <div class="cookie-policy-table-wrap">
+        <table class="cookie-policy-table">
+          <colgroup>
+            <col style="width:14%">
+            <col style="width:12%">
+            <col style="width:39%">
+            <col style="width:15%">
+            <col style="width:12%">
+            <col style="width:8%">
+          </colgroup>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Provider</th>
+              <th>Purpose</th>
+              <th>Duration</th>
+              <th>Attributes</th>
+              <th>Type</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>cf_clearance</code></td>
+              <td>Cloudflare</td>
+              <td>Shows Cloudflare that your browser passed a security challenge, so the challenge is not repeated on every request.</td>
+              <td>Set by Cloudflare challenge configuration; valid only while Cloudflare accepts the clearance</td>
+              <td>
+                <span class="cookie-attr-badge badge-sec">Secure</span>
+                <span class="cookie-attr-badge badge-str">SameSite=None</span>
+                <span class="cookie-attr-badge badge-str">Partitioned</span>
+              </td>
+              <td>Essential</td>
+            </tr>
+            <tr>
+              <td><code>__cf_bm</code></td>
+              <td>Cloudflare</td>
+              <td>Cloudflare Bot Management cookie used to help distinguish normal traffic from automated abuse.</td>
+              <td>30 minutes of inactivity</td>
+              <td>
+                <span class="cookie-attr-badge badge-ho">HttpOnly</span>
+                <span class="cookie-attr-badge badge-sec">Secure</span>
+                <span class="cookie-attr-badge badge-str">SameSite=None</span>
+              </td>
+              <td>Essential</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p style="font-size:13px;color:var(--fg-50);">
+        For Cloudflare's full cookie documentation and their data processing practices, see
+        <a href="https://developers.cloudflare.com/fundamentals/reference/policies-compliances/cloudflare-cookies/" target="_blank" rel="noopener noreferrer">Cloudflare Cookies</a>
+        and the <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflare Privacy Policy</a>.
+      </p>
+
+      <h2>4. Cookie security</h2>
+      <div class="info-box">
+        <p style="margin:0 0 var(--s2);font-size:14px;color:var(--fg-70);">
+          <strong style="color:var(--fg);">HttpOnly</strong> — JavaScript cannot read the cookie. Used for <code>account_session</code>.
+        </p>
+        <p style="margin:0 0 var(--s2);font-size:14px;color:var(--fg-70);">
+          <strong style="color:var(--fg);">Secure</strong> — The browser only sends the cookie over HTTPS.
+        </p>
+        <p style="margin:0 0 var(--s2);font-size:14px;color:var(--fg-70);">
+          <strong style="color:var(--fg);">SameSite=Lax</strong> — Helps block most cross-site request attacks while keeping normal login/navigation flows working.
+        </p>
+        <p style="margin:0;font-size:14px;color:var(--fg-70);">
+          <strong style="color:var(--fg);">JS-readable</strong> — Our frontend can read this cookie. Used only for the CSRF token fallback and preference storage.
+        </p>
+      </div>
+
+      <h2>5. Why no opt-in for essential cookies?</h2>
+      <p>In regions with cookie-consent rules, non-essential cookies normally require consent. The cookies listed above are essential because they provide login, account security, preference storage, and bot protection. If we add analytics, advertising, or other non-essential cookies later, we will ask for consent first where required.</p>
+
+      <h2>6. Managing and deleting cookies</h2>
+      <p>You can view, block, or delete cookies in your browser at any time. Blocking essential cookies will prevent login, dashboard access, and ad-step redemption from working.</p>
+      <ul>
+        <li><strong>Chrome / Edge:</strong> Settings &gt; Privacy and security &gt; Cookies and other site data &gt; See all site data and permissions</li>
+        <li><strong>Firefox:</strong> Settings &gt; Privacy &amp; Security &gt; Cookies and Site Data &gt; Manage Data</li>
+        <li><strong>Safari:</strong> Settings &gt; Privacy &gt; Manage Website Data</li>
+        <li><strong>Mobile browsers:</strong> Clear browser data or site-specific data in your browser's settings app.</li>
+      </ul>
+
+      <h2>7. Your consent settings</h2>
+      <div style="margin-top:var(--s4);padding:var(--s5);background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);">
+        <h3 style="margin-top:0;margin-bottom:var(--s2);">Your current settings</h3>
+        <p id="cookie-status" style="font-size:14px;color:var(--fg-50);margin-bottom:var(--s3);">Loading.</p>
+        <div style="display:flex;gap:var(--s2);flex-wrap:wrap;">
+          <button class="btn btn-primary btn-sm" data-cookie-manage>Cookie settings</button>
+        </div>
+      </div>
+
+      <h2>8. Third-party ad-wall providers</h2>
+      <p>Free license keys may use ad-wall providers such as <strong>Work.ink</strong> and <strong>Linkvertise</strong>. When you leave Project Real and enter those flows, their own cookie and privacy policies apply:
+        <a href="https://work.ink/privacy-policy" target="_blank" rel="noopener noreferrer">work.ink</a> and
+        <a href="https://linkvertise.com/privacy-policy" target="_blank" rel="noopener noreferrer">linkvertise.com</a>.
+      </p>
+
+      <h2>9. Changes to this policy</h2>
+      <p>We update this Cookie Policy when our website, backend, or legal requirements change. Material changes will be announced via our Discord server. The latest version is always at <strong>projectreal.net/cookies</strong>.</p>
+
+      <h2>10. Contact</h2>
+      <p>Cookie and privacy questions: <a href="cdn-cgi/l/email-protection.html#80f3f5f0f0eff2f4c0f0f2efeae5e3f4f2e5e1ecaeeee5f4"><span class="__cf_email__" data-cfemail="fe8d8b8e8e918c8abe8e8c91949b9d8a8c9b9f92d0909b8a">[email&#160;protected]</span></a>. Full data processing information: <a href="privacy.html">Privacy Policy</a>.</p>
+
+      <p class="prose-meta">Last updated: May 14, 2026.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer" aria-label="Footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo"><img src="assets/real-icon.png" alt="Real" width="22" height="22" />Real</a>
+        <p class="footer-desc">A Lua executor, made by us. Fast. Stable. Yours to shape.</p>
+        <p >© 2026 Project Real.</p>
+      </div>
+      <div class="footer-col"><p class="footer-col-title">Product</p><ul>
+        <li><a href="index.html#models">Tour</a></li>
+        <li><a href="index.html#features">Why Real</a></li>
+        <li><a href="index.html#themes">Themes</a></li>
+        <li><a href="download.html">Download</a></li>
+        <li><a href="license.html">License</a></li>
+      </ul></div>
+      <div class="footer-col"><p class="footer-col-title">Company</p><ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="https://discord.gg/projectreal" target="_blank" rel="noopener">Discord</a></li>
+      </ul></div>
+      <div class="footer-col"><p class="footer-col-title">Legal</p><ul>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="cookies.html">Cookies</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <nav>
+        <a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="cookies.html">Cookies</a>
+      </nav>
+      <p><strong>PROJECTREAL.NET</strong> is the only official domain.</p>
+    </div>
+  </div>
+</footer>
+
+<script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="module" src="js/main.js"></script>
+<script>
+(function(){
+  var io = new IntersectionObserver(function(entries) {
+    entries.forEach(function(e) { if (e.isIntersecting) { e.target.classList.add('revealed'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('[data-reveal], [data-stagger], [data-float]').forEach(function(el) { io.observe(el); });
+  var bar = document.querySelector('.scroll-progress');
+  if (bar) window.addEventListener('scroll', function() { var h = document.documentElement; bar.style.setProperty('--p', (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100 + '%'); }, { passive: true });
+  var nav = document.querySelector('.nav');
+  if (nav) { var on = function() { nav.classList.toggle('scrolled', window.scrollY > 8); }; window.addEventListener('scroll', on, { passive: true }); on(); }
+})();
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"8818ca170c3540c58863774adade397e","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a0407f085810d0ee',t:'MTc4MDE3MzAyMQ=='};var a=document.createElement('script');a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/8fc8ed1d8752/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+
+<!-- Mirrored from projectreal.net/cookies by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 30 May 2026 20:30:31 GMT -->
+</html>

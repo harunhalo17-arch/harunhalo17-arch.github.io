@@ -1,0 +1,66 @@
+/* =========================================================
+   Real -- Design Tokens
+   Single source of truth for all CSS custom properties.
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&amp;family=Geist+Mono:wght@400;500&amp;display=swap');
+
+:root {
+  /* --- Surfaces --- */
+  --bg:           #000000;
+  --bg-2:         #060606;
+  --bg-3:         #0c0c0c;
+  --surface:      rgba(255,255,255,0.035);
+  --surface-2:    rgba(255,255,255,0.06);
+  --border:       rgba(255,255,255,0.08);
+  --border-2:     rgba(255,255,255,0.12);
+
+  /* --- Text --- */
+  --fg:           #f5f5f7;
+  --fg-90:        rgba(245,245,247,0.92);
+  --fg-70:        rgba(245,245,247,0.72);
+  --fg-50:        rgba(245,245,247,0.5);
+  --fg-30:        rgba(245,245,247,0.3);
+  --fg-15:        rgba(245,245,247,0.15);
+
+  /* --- Accent (pure white for dark UI) --- */
+  --accent:       #ffffff;
+  --accent-hover: rgba(255,255,255,0.85);
+  --accent-dim:   rgba(255,255,255,0.6);
+
+  /* --- Border radii --- */
+  --r-xs: 6px;
+  --r-sm: 10px;
+  --r-md: 16px;
+  --r-lg: 22px;
+  --r-xl: 28px;
+  --r-2xl: 36px;
+
+  /* --- Shadows --- */
+  --shadow-1: 0 1px 2px rgba(0,0,0,0.4);
+  --shadow-2: 0 20px 40px -16px rgba(0,0,0,0.7);
+  --shadow-3: 0 40px 100px rgba(0,0,0,0.6);
+
+  /* --- Spacing scale --- */
+  --s1:  4px;
+  --s2:  8px;
+  --s3:  16px;
+  --s4:  24px;
+  --s5:  32px;
+  --s6:  48px;
+  --s7:  64px;
+  --s8:  96px;
+  --s9:  128px;
+  --s10: 160px;
+  --s11: 192px;
+
+  /* --- Typography --- */
+  --font:  'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --mono:  'Geist Mono', 'JetBrains Mono', ui-monospace, monospace;
+
+  /* --- Motion --- */
+  --ease:    cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --dur:     0.6s;
+  --dur-sm:  0.3s;
+}

@@ -1,0 +1,58 @@
+/* =========================================================
+   Real -- Animations
+   ========================================================= */
+
+/* -------- REVEAL -------- */
+[data-reveal], [data-stagger] > *, [data-float] {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
+  will-change: opacity, transform;
+}
+[data-reveal].revealed,
+[data-stagger].revealed > *,
+[data-float].revealed {
+  opacity: 1;
+  transform: none;
+}
+[data-stagger].revealed > *:nth-child(2) { transition-delay: 80ms; }
+[data-stagger].revealed > *:nth-child(3) { transition-delay: 160ms; }
+[data-stagger].revealed > *:nth-child(4) { transition-delay: 240ms; }
+[data-stagger].revealed > *:nth-child(5) { transition-delay: 320ms; }
+[data-stagger].revealed > *:nth-child(6) { transition-delay: 400ms; }
+
+/* -------- ENTER -------- */
+.enter-1, .enter-2, .enter-3, .enter-4, .enter-5, .enter-mockup {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: enter 1s var(--ease) forwards;
+}
+.enter-2 { animation-delay: 0.08s; }
+.enter-3 { animation-delay: 0.16s; }
+.enter-4 { animation-delay: 0.24s; }
+.enter-5 { animation-delay: 0.32s; }
+.enter-mockup { animation-delay: 0.4s; transform: translateY(60px); }
+
+@keyframes enter {
+  to { opacity: 1; transform: none; }
+}
+
+/* -------- REDUCED MOTION -------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* -------- SKELETON -------- */
+.skeleton-img {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, rgba(255,255,255,0.04) 25%, rgba(255,255,255,0.08) 50%, rgba(255,255,255,0.04) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+  z-index: 1;
+}
+.skeleton-img.hidden { display: none; }
+@keyframes shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }

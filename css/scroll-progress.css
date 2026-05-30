@@ -1,0 +1,13 @@
+/* =========================================================
+   Real -- Scroll Progress Bar
+   ========================================================= */
+
+.scroll-progress {
+  position: fixed;
+  top: 0; left: 0;
+  height: 1px;
+  width: var(--p, 0%);
+  background: var(--fg-50);
+  z-index: 200;
+  transition: width 0.1s linear;
+}

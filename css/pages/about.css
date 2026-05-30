@@ -1,0 +1,7 @@
+/* =========================================================
+   Real -- About Page
+   ========================================================= */
+
+@media (max-width: 760px) {
+  section.section-band [data-stagger] { grid-template-columns: 1fr !important; }
+}
